@@ -28,6 +28,16 @@ public class BiodataMahasiswa {
         System.out.print("Status Aktif (true/false): ");
         boolean statusAktif = scanner.nextBoolean();
 
+        System.out.print("Semester saat ini: ");
+        int semester = scanner.nextInt();
+        scanner.nextLine();
+
+        System.out.print("Jurusan: ");
+        String jurusan = scanner.nextLine();
+
+        System.out.print("Tahun Masuk: ");
+        int tahunMasuk = scanner.nextInt();
+
         // TODO: Tambahkan input untuk:
         // - Semester saat ini (int)
         // - Jurusan (String)
@@ -41,6 +51,9 @@ public class BiodataMahasiswa {
         System.out.println("IPK       : " + ipk);
         System.out.println("Tinggi    : " + tinggiBadan + " cm");
         System.out.println("Status    : " + (statusAktif ? "Aktif" : "Tidak Aktif"));
+        System.out.println("Semester  : " + semester);
+        System.out.println("Jurusan   : " + jurusan);
+        System.out.println("Tahun Masuk: " + tahunMasuk);
 
         // TODO: Lengkapi output untuk data yang ditambahkan
 

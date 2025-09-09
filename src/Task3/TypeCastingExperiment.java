@@ -33,6 +33,27 @@ public class TypeCastingExperiment {
         System.out.println("\\nOverflow Example:");
         System.out.println("int: " + largeInt + " -> byte: " + overflowByte);
 
+        // 5.Convert long ke int dengan nilai besar
+        long bigLong = 500;
+        int fromLongToInt = (int) bigLong;
+
+        System.out.println("\\nConvert long ke int:");
+        System.out.println("long: " + bigLong + " -> int: " + fromLongToInt);
+
+        // 6. Convert float ke int
+        float floatValue = 123.456f;
+        int fromFloatToInt = (int) floatValue;
+
+        System.out.println("\\nConvert float ke int:");
+        System.out.println("float: " + floatValue + " -> int: " + fromFloatToInt);
+
+        // 7. Convert double ke float
+        double bigDouble = 123456789.123456789;
+        float fromDoubleToFloat = (float) bigDouble;
+
+        System.out.println("\\nConvert double ke float:");
+        System.out.println("double: " + bigDouble + " -> float: " + fromDoubleToFloat);
+
         // TODO: Eksperimen dengan kasus-kasus berikut:
         // - Convert long ke int dengan nilai besar
         // - Convert float ke int

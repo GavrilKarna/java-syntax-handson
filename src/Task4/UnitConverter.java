@@ -25,11 +25,19 @@ public class UnitConverter {
             case 2:
                 // TODO: Implementasikan konversi Celsius ke Fahrenheit
                 // Rumus: F = (C × 9/5) + 32
+                System.out.print("Masukkan suhu dalam Celsius: ");
+                double celsius = scanner.nextDouble();
+                double fahrenheit = (celsius * 9 / 5) + 32;
+                System.out.println(celsius + "°C = " + fahrenheit + "°F");
                 break;
 
             case 3:
                 // TODO: Implementasikan konversi Rupiah ke Dollar
                 // Perhatikan penggunaan tipe data yang tepat untuk mata uang
+                System.out.print("Masukkan jumlah uang dalam Rupiah: ");
+                double rupiah = scanner.nextDouble();
+                double dollar = rupiah / 15000; // kurs tetap 1$ = Rp15000
+                System.out.println("Rp" + rupiah + " = $" + dollar);
                 break;
 
             default:

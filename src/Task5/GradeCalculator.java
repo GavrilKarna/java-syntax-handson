@@ -30,24 +30,33 @@ public class GradeCalculator {
 
         // Tentukan grade huruf
         char gradeHuruf;
+        double nilaiSkala4;
         String keterangan;
 
         if (nilaiAkhir >= 85) {
             gradeHuruf = 'A';
+            nilaiSkala4 = 4.0;
             keterangan = "Sangat Baik";
         } else if (nilaiAkhir >= 70) {
             gradeHuruf = 'B';
+            nilaiSkala4 = 3.0;
             keterangan = "Baik";
         } else if (nilaiAkhir >= 60) {
             gradeHuruf = 'C';
+            nilaiSkala4 = 2.0;
             keterangan = "Cukup";
         } else if (nilaiAkhir >= 50) {
             gradeHuruf = 'D';
+            nilaiSkala4 = 1.0;
             keterangan = "Kurang";
         } else {
             gradeHuruf = 'E';
+            nilaiSkala4 = 0.0;
             keterangan = "Gagal";
         }
+
+        // Status kelulusan
+        String status = (nilaiAkhir >= 60) ? "Lulus" : "Tidak Lulus";
 
         // Output hasil
         System.out.println("\\n=== HASIL PERHITUNGAN NILAI ===");
@@ -58,7 +67,9 @@ public class GradeCalculator {
         System.out.println("Nilai UAS     : " + nilaiUAS);
         System.out.println("Nilai Akhir   : " + String.format("%.2f", nilaiAkhir));
         System.out.println("Grade         : " + gradeHuruf);
+        System.out.println("Skala 4.0     : " + nilaiSkala4);
         System.out.println("Keterangan    : " + keterangan);
+        System.out.println("Status        : " + status);
 
         // TODO: Tambahkan fitur:
         // - Validasi input (nilai harus 0-100)
@@ -66,5 +77,19 @@ public class GradeCalculator {
         // - Status kelulusan (lulus jika >= 60)
 
         scanner.close();
+    }
+    // Method untuk validasi input nilai (0-100)
+    public static double inputNilai(Scanner scanner, String pesan) {
+        double nilai;
+        while (true) {
+            System.out.print(pesan);
+            nilai = scanner.nextDouble();
+            if (nilai >= 0 && nilai <= 100) {
+                break;
+            } else {
+                System.out.println("⚠️ Nilai harus antara 0 - 100. Silakan coba lagi.");
+            }
+        }
+        return nilai;
     }
 }

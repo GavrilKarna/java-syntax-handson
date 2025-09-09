@@ -4,7 +4,7 @@ public class SyntaxChecker {
     public static void main(String[] args) {
         // Coba identifikasi kesalahan dalam kode berikut
         int number2 = 10;
-        String firstname = "Budi";
+        String firstname = "Gavril";
         int classnumber = 25;
         System.out.println("Hello World");
         boolean isActive = true;
